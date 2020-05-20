@@ -15,5 +15,5 @@ Currently, Exchange Online PowerShell tools do not support the use of a service 
 2. In the Azure Automation portal, browse to the automation account you created
 3. Create a credential from Shared Resources\Credentials
 4. For your credential name, use ORCA, and then enter the username and password for your service account
-5. From the Module Gallery section, add "ORCA" and "ExchangeOnlineManagement". This will take some time and you can see the status from the "Modules" section.
+5. From the Module Gallery section, add "Az.Accounts", "Az.Automation", "ORCA" and "ExchangeOnlineManagement" in this order. This will take some time and you can see the status from the "Modules" section.
 6. Create a new runbook of type 'PowerShell'
